@@ -20,11 +20,10 @@ Table of contents
 * [License](#license)
 
 ### Prerequisites
-* Unity Editor version 2020.* 
-* Android 4.4 (API level 19)+ (when building for Android)
+* Unity Editor version 6000.0 LTS (6000.0.65f1)
+* Android 5.1 (API level 22)+ (when building for Android)
 * iOS 9.0+ (when building for iOS)
 
-*The app will work on unity versions <= 2022 but requires some adjustments to the build and resource files.
 
 ## Project Setup
 

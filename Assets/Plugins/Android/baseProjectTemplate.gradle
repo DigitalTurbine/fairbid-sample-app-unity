@@ -1,32 +1,9 @@
-buildscript {
-    repositories {**ARTIFACTORYREPOSITORY**
-        google()
-        mavenCentral()
-        gradlePluginPortal()
-        maven {
-            url = uri("https://storage.googleapis.com/r8-releases/raw")
-        }
-    }
-
-    dependencies {
-        classpath 'com.android.tools.build:gradle:7.4.2'
-        classpath("com.android.tools:r8:8.3.37")
-        **BUILD_SCRIPT_DEPS**
-    }
-}
-
 plugins {
-    
-}
-
-allprojects {
-    repositories {**ARTIFACTORYREPOSITORY**
-        google()
-        mavenCentral()
-        flatDir {
-            dirs "${project(':unityLibrary').projectDir}/libs"
-        }
-    }
+    // AGP must be compatible with the Gradle version bundled with Unity 6000.0
+    // https://docs.unity3d.com/6000.0/Documentation/Manual/android-gradle-overview.html
+    id 'com.android.application' version '8.10.0' apply false
+    id 'com.android.library' version '8.10.0' apply false
+    **BUILD_SCRIPT_DEPS**
 }
 
 task clean(type: Delete) {
