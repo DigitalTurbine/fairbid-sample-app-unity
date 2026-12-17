@@ -21,7 +21,7 @@ Table of contents
 
 ### Prerequisites
 * Unity Editor version 6000.0 LTS (6000.0.65f1)
-* Android 5.1 (API level 22)+ (when building for Android)
+* Android 6.0 (API level 23)+ (when building for Android)
 * iOS 9.0+ (when building for iOS)
 
 
